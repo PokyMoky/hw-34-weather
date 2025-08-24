@@ -1,0 +1,75 @@
+:root {
+    font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+
+    color-scheme: light dark;
+    color: rgba(255, 255, 255, 0.87);
+    background-color: #242424;
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+main {
+    width: 500px;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    place-items: center;
+    min-width: 320px;
+    min-height: 100vh;
+    color: #dcdcdc;
+    background:radial-gradient(at 67.83929722670135% 0.27836770389014776%, hsl(193, 67%, 41%) 0%, hsl(208, 50%, 23%) 100%), radial-gradient(at 55.514781761241395% 7.3799931450868055%, hsl(52, 100%, 82%) 0%, hsl(46, 42%, 32%) 100%), radial-gradient(at 91.08794615723158% 87.28949205099505%, hsla(338.4375, 100%, 74.90196078431373%, 1) 0%, hsla(338.4375, 100%, 74.90196078431373%, 0) 100%), radial-gradient(at 99.13879359240322% 71.32930684632598%, hsla(28.732394366197184, 94.66666666666669%, 70.58823529411764%, 1) 0%, hsla(28.732394366197184, 94.66666666666669%, 70.58823529411764%, 0) 100%), radial-gradient(at 2.674542923920853% 40.50314178727662%, hsla(104.62809917355372, 92.36641221374046%, 74.31372549019608%, 1) 0%, hsla(104.62809917355372, 92.36641221374046%, 74.31372549019608%, 0) 100%), radial-gradient(at 96.5095213839596% 29.10245875610088%, hsla(194.3801652892562, 92.36641221374046%, 74.31372549019608%, 1) 0%, hsla(194.3801652892562, 92.36641221374046%, 74.31372549019608%, 0) 100%), radial-gradient(at 19.99691678269676% 78.4377952030098%, hsla(241.3186813186813, 100%, 82.15686274509804%, 1) 0%, hsla(241.3186813186813, 100%, 82.15686274509804%, 0) 100%);
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+form {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+input {
+    padding: 0.3rem 0.8rem;
+    font-size: 1.25rem;
+    background-color: rgba(255, 255, 255, 0);
+    border: 1px solid #dcdcdc;
+    border-radius: 7px;
+    color: #dcdcdc;
+}
+
+input::placeholder {
+    color: #dcdcdc;
+}
+
+input:focus {
+    outline: 1px solid whitesmoke;
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+input:active {
+    background-color: rgba(255, 255, 255, 0);
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: rgba(245, 245, 245, 0.49);
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  background-color: rgba(245, 245, 245, 0.82);
+}
